@@ -303,5 +303,10 @@ namespace rental_mobil
             txtEditUsername.Text = "";
             txtEditPassword.Text = "";
         }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

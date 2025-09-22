@@ -75,10 +75,10 @@ namespace rental_mobil
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Californian FB", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(521, 12);
+            this.label2.Font = new System.Drawing.Font("Poppins", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(452, 9);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(48, 19);
+            this.label2.Size = new System.Drawing.Size(61, 28);
             this.label2.TabIndex = 3;
             this.label2.Text = "label2";
             this.label2.TextAlign = System.Drawing.ContentAlignment.BottomRight;
@@ -87,11 +87,11 @@ namespace rental_mobil
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Californian FB", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Poppins", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.label1.Location = new System.Drawing.Point(3, 9);
+            this.label1.Location = new System.Drawing.Point(3, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(133, 31);
+            this.label1.Size = new System.Drawing.Size(162, 48);
             this.label1.TabIndex = 0;
             this.label1.Text = "Data Mobil";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -111,6 +111,8 @@ namespace rental_mobil
             // btnLogout
             // 
             this.btnLogout.BackColor = System.Drawing.Color.Red;
+            this.btnLogout.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnLogout.Font = new System.Drawing.Font("Poppins", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLogout.Location = new System.Drawing.Point(21, 410);
             this.btnLogout.Name = "btnLogout";
             this.btnLogout.Size = new System.Drawing.Size(81, 28);
@@ -152,10 +154,11 @@ namespace rental_mobil
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Californian FB", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label3.Font = new System.Drawing.Font("Poppins", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.Location = new System.Drawing.Point(18, 11);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(81, 19);
+            this.label3.Size = new System.Drawing.Size(95, 26);
             this.label3.TabIndex = 4;
             this.label3.Text = "Kelola User";
             this.label3.Click += new System.EventHandler(this.label3_Click);
@@ -171,12 +174,13 @@ namespace rental_mobil
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Californian FB", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(6, 9);
+            this.label6.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label6.Font = new System.Drawing.Font("Poppins", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(13, 10);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(117, 19);
+            this.label6.Size = new System.Drawing.Size(94, 26);
             this.label6.TabIndex = 4;
-            this.label6.Text = "Daftar Pelanggan";
+            this.label6.Text = "Pelanggan";
             this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
             // panel4
@@ -191,11 +195,12 @@ namespace rental_mobil
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Californian FB", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label4.Font = new System.Drawing.Font("Poppins", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.label4.Location = new System.Drawing.Point(24, 12);
+            this.label4.Location = new System.Drawing.Point(11, 10);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(76, 19);
+            this.label4.Size = new System.Drawing.Size(97, 26);
             this.label4.TabIndex = 4;
             this.label4.Text = "Dashboard";
             this.label4.Click += new System.EventHandler(this.label4_Click);
@@ -211,10 +216,11 @@ namespace rental_mobil
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Californian FB", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label7.Font = new System.Drawing.Font("Poppins", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.Location = new System.Drawing.Point(1, 9);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(123, 19);
+            this.label7.Size = new System.Drawing.Size(126, 23);
             this.label7.TabIndex = 4;
             this.label7.Text = "Riwayat Transaksi";
             this.label7.Click += new System.EventHandler(this.label7_Click);
@@ -231,19 +237,21 @@ namespace rental_mobil
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Californian FB", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(24, 12);
+            this.label5.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label5.Font = new System.Drawing.Font("Poppins", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(11, 8);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(80, 19);
+            this.label5.Size = new System.Drawing.Size(94, 26);
             this.label5.TabIndex = 4;
             this.label5.Text = "Data Mobil";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // flowMobil
             // 
             this.flowMobil.AutoScroll = true;
-            this.flowMobil.Location = new System.Drawing.Point(128, 102);
+            this.flowMobil.Location = new System.Drawing.Point(128, 93);
             this.flowMobil.Name = "flowMobil";
-            this.flowMobil.Size = new System.Drawing.Size(672, 348);
+            this.flowMobil.Size = new System.Drawing.Size(672, 353);
             this.flowMobil.TabIndex = 5;
             this.flowMobil.Paint += new System.Windows.Forms.PaintEventHandler(this.flowLayoutPanel1_Paint);
             // 
@@ -253,14 +261,15 @@ namespace rental_mobil
             this.panel9.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel9.Location = new System.Drawing.Point(127, 45);
             this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(673, 58);
+            this.panel9.Size = new System.Drawing.Size(673, 46);
             this.panel9.TabIndex = 6;
             // 
             // btnTambahMobil
             // 
             this.btnTambahMobil.BackColor = System.Drawing.Color.Lime;
+            this.btnTambahMobil.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnTambahMobil.Font = new System.Drawing.Font("Poppins", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnTambahMobil.Location = new System.Drawing.Point(586, 23);
+            this.btnTambahMobil.Location = new System.Drawing.Point(595, 12);
             this.btnTambahMobil.Name = "btnTambahMobil";
             this.btnTambahMobil.Size = new System.Drawing.Size(75, 23);
             this.btnTambahMobil.TabIndex = 0;

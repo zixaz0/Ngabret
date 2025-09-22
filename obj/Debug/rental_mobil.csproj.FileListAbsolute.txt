@@ -48,3 +48,4 @@ D:\rental_mobil\rental_mobil\obj\Debug\rental_mobil.exe
 D:\rental_mobil\rental_mobil\obj\Debug\rental_mobil.pdb
 D:\rental_mobil\rental_mobil\obj\Debug\rental_mobil.csproj.AssemblyReference.cache
 D:\rental_mobil\rental_mobil\obj\Debug\rental_mobil.FormTambahMobil.resources
+D:\rental_mobil\rental_mobil\obj\Debug\rental_mobil.FormEditMobil.resources

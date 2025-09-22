@@ -122,7 +122,14 @@ namespace rental_mobil
                         };
                         btnEdit.Click += (s, e) =>
                         {
-                            MessageBox.Show($"Buka edit form untuk ID = {id}");
+                            FormEditMobil editForm = new FormEditMobil(
+                                id, merk, model, tahun, noPlat, harga.ToString()
+                            );
+
+                            if (editForm.ShowDialog() == DialogResult.OK)
+                            {
+                                LoadMobil(); // refresh data setelah edit
+                            }
                         };
 
                         // Tombol Delete
@@ -253,6 +260,11 @@ namespace rental_mobil
                     LoadMobil();
                 }
             }
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
         }
     }
    

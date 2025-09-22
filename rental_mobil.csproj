@@ -122,6 +122,12 @@
     <Compile Include="DataPelangganAdmin.Designer.cs">
       <DependentUpon>DataPelangganAdmin.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormEditMobil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEditMobil.Designer.cs">
+      <DependentUpon>FormEditMobil.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormTambahMobil.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -159,6 +165,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="DataPelangganAdmin.resx">
       <DependentUpon>DataPelangganAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEditMobil.resx">
+      <DependentUpon>FormEditMobil.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormTambahMobil.resx">
       <DependentUpon>FormTambahMobil.cs</DependentUpon>
